@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T22:24:30.307Z",
+  "generatedAt": "2026-11-29T12:32:07.729Z",
   "plugins": [
     {
       "id": "agent-chrome",
@@ -36,6 +36,21 @@
       "distribution": {
         "type": "github-release",
         "repo": "botmux-ai/botmux-plugin-github"
+      }
+    },
+    {
+      "id": "weixin-bridge",
+      "package": "@fangyeqing/botmux-plugin-weixin-bridge",
+      "displayName": "Weixin Bridge",
+      "description": "Connect personal WeChat text chats to Botmux with QR pairing, per-user sessions and durable message queues.",
+      "repo": "https://github.com/fangyeqing/botmux-plugin-weixin-bridge",
+      "docs": "https://github.com/fangyeqing/botmux-plugin-weixin-bridge#readme",
+      "categories": [
+        "integration",
+        "messaging"
+      ],
+      "compatibility": {
+        "botmux": ">=3.56.0"
       }
     }
   ]
