@@ -1,0 +1,20 @@
+{
+  "id": "github",
+  "package": "@botmux-ai/plugin-github",
+  "displayName": "GitHub",
+  "description": "Monitor GitHub pull requests via ETag polling and optional loopback webhooks, and automatically create crash-safe Botmux review groups.",
+  "repo": "https://github.com/botmux-ai/botmux-plugin-github",
+  "docs": "https://github.com/botmux-ai/botmux-plugin-github#readme",
+  "categories": [
+    "code-review",
+    "github"
+  ],
+  "compatibility": {
+    "botmux": ">=0.0.0"
+  },
+  "official": true,
+  "distribution": {
+    "type": "github-release",
+    "repo": "botmux-ai/botmux-plugin-github"
+  }
+}
