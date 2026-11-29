@@ -12,15 +12,18 @@
     },
     "package": {
       "type": "string",
-      "minLength": 1
+      "minLength": 1,
+      "maxLength": 214
     },
     "displayName": {
       "type": "string",
-      "minLength": 1
+      "minLength": 1,
+      "maxLength": 120
     },
     "description": {
       "type": "string",
-      "minLength": 1
+      "minLength": 1,
+      "maxLength": 1000
     },
     "repo": {
       "type": "string",
@@ -32,6 +35,7 @@
     },
     "categories": {
       "type": "array",
+      "maxItems": 12,
       "items": {
         "type": "string",
         "pattern": "^[a-z][a-z0-9-]{0,31}$"
@@ -45,10 +49,47 @@
       "properties": {
         "botmux": {
           "type": "string",
-          "minLength": 1
+          "minLength": 1,
+          "maxLength": 100
         }
       }
+    },
+    "official": {
+      "type": "boolean"
+    },
+    "distribution": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type"],
+          "properties": {
+            "type": {
+              "const": "npm"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "repo"],
+          "properties": {
+            "type": {
+              "const": "github-release"
+            },
+            "repo": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+            },
+            "assetPattern": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[A-Za-z0-9._@*?+-]+$"
+            }
+          }
+        }
+      ]
     }
   }
 }
-
