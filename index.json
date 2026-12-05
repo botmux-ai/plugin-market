@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T12:32:07.729Z",
+  "generatedAt": "2026-12-02T04:49:02.890Z",
   "plugins": [
     {
       "id": "agent-chrome",
@@ -36,6 +36,27 @@
       "distribution": {
         "type": "github-release",
         "repo": "botmux-ai/botmux-plugin-github"
+      }
+    },
+    {
+      "id": "open-lark",
+      "package": "@botmux-ai/plugin-open-lark",
+      "displayName": "Open Lark",
+      "description": "Official lightweight IM User Bridge and MCP client plugin connecting Botmux to your self-hosted Open Lark /agent/v1 service.",
+      "repo": "https://github.com/botmux-ai/botmux-plugin-open-lark",
+      "docs": "https://github.com/botmux-ai/botmux-plugin-open-lark#readme",
+      "categories": [
+        "im-bridge",
+        "lark",
+        "mcp"
+      ],
+      "compatibility": {
+        "botmux": ">=3.59.40"
+      },
+      "official": true,
+      "distribution": {
+        "type": "github-release",
+        "repo": "botmux-ai/botmux-plugin-open-lark"
       }
     },
     {
