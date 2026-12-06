@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T04:49:02.890Z",
+  "generatedAt": "2026-12-06T18:55:45.542Z",
   "plugins": [
     {
       "id": "agent-chrome",
@@ -17,6 +17,25 @@
         "botmux": ">=0.0.0"
       },
       "official": true
+    },
+    {
+      "id": "fleet-health",
+      "package": "botmux-plugin-fleet-health",
+      "displayName": "Health Monitor",
+      "description": "Watch the local Botmux fleet: evidence-backed incidents (offline bots, crash loops, sessions stuck in working, queued input, log error bursts) on a Dashboard page, plus a confirmation-gated daemon restart that refuses while any turn may be interrupted.",
+      "repo": "https://github.com/xidongyuandong/botmux-plugin-fleet-health",
+      "docs": "https://github.com/xidongyuandong/botmux-plugin-fleet-health#readme",
+      "categories": [
+        "monitoring",
+        "operations"
+      ],
+      "compatibility": {
+        "botmux": ">=3.59.40"
+      },
+      "distribution": {
+        "type": "github-release",
+        "repo": "xidongyuandong/botmux-plugin-fleet-health"
+      }
     },
     {
       "id": "github",
