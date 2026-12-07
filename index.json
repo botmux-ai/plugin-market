@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T04:49:02.890Z",
+  "generatedAt": "2026-12-07T12:29:25.412Z",
   "plugins": [
     {
       "id": "agent-chrome",
@@ -17,6 +17,25 @@
         "botmux": ">=0.0.0"
       },
       "official": true
+    },
+    {
+      "id": "chat-follower",
+      "package": "@yeyitech/botmux-plugin-chat-follower",
+      "displayName": "Chat Follower",
+      "description": "Automatically invite your Feishu/Lark bot into newly joined internal groups with baseline seeding, external-chat protection, name/ID filters, dry-run mode, and Dashboard/CLI controls.",
+      "repo": "https://github.com/yeyitech/botmux-plugin-chat-follower",
+      "docs": "https://github.com/yeyitech/botmux-plugin-chat-follower#readme",
+      "categories": [
+        "automation",
+        "feishu"
+      ],
+      "compatibility": {
+        "botmux": ">=3.59.0"
+      },
+      "distribution": {
+        "type": "github-release",
+        "repo": "yeyitech/botmux-plugin-chat-follower"
+      }
     },
     {
       "id": "github",
