@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T12:29:25.412Z",
+  "generatedAt": "2026-12-14T13:23:34.198Z",
   "plugins": [
     {
       "id": "agent-chrome",
@@ -30,7 +30,7 @@
         "feishu"
       ],
       "compatibility": {
-        "botmux": ">=3.59.0"
+        "botmux": ">=3.59.38"
       },
       "distribution": {
         "type": "github-release",

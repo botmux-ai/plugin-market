@@ -10,7 +10,7 @@
     "feishu"
   ],
   "compatibility": {
-    "botmux": ">=3.59.0"
+    "botmux": ">=3.59.38"
   },
   "distribution": {
     "type": "github-release",
