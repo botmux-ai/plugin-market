@@ -1,0 +1,20 @@
+{
+  "id": "user-channel",
+  "package": "@yeyitech/botmux-plugin-user-channel",
+  "displayName": "User Channel",
+  "description": "Receive, filter, and reply to Feishu/Lark messages as your own user account, waking Botmux headless agent sessions from any chat with live context, Markdown RichText rendering, and emoji status reactions.",
+  "repo": "https://github.com/yeyitech/botmux-plugin-user-channel",
+  "docs": "https://github.com/yeyitech/botmux-plugin-user-channel#readme",
+  "categories": [
+    "integration",
+    "feishu",
+    "messaging"
+  ],
+  "compatibility": {
+    "botmux": ">=3.59.38"
+  },
+  "distribution": {
+    "type": "github-release",
+    "repo": "yeyitech/botmux-plugin-user-channel"
+  }
+}
