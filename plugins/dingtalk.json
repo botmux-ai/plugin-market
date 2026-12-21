@@ -1,0 +1,20 @@
+{
+  "id": "dingtalk",
+  "package": "@botmux-ai/plugin-dingtalk",
+  "displayName": "DingTalk",
+  "description": "DingTalk IM channel with per-connection gateways, isolated native cores and host-admin connection management",
+  "repo": "https://github.com/botmux-ai/botmux-plugin-dingtalk",
+  "docs": "https://github.com/botmux-ai/botmux-plugin-dingtalk#readme",
+  "categories": [
+    "integration",
+    "messaging"
+  ],
+  "compatibility": {
+    "botmux": ">=3.77.0"
+  },
+  "official": true,
+  "distribution": {
+    "type": "github-release",
+    "repo": "botmux-ai/botmux-plugin-dingtalk"
+  }
+}
