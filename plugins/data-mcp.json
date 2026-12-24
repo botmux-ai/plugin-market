@@ -1,0 +1,20 @@
+{
+  "id": "data-mcp",
+  "package": "@botmux-ai/plugin-data-mcp",
+  "displayName": "Data MCP",
+  "description": "Official Botmux plugin for identity-bound Data MCP access, SQL query validation/export, and protected host result delivery.",
+  "repo": "https://github.com/botmux-ai/botmux-plugin-data-mcp",
+  "docs": "https://github.com/botmux-ai/botmux-plugin-data-mcp#readme",
+  "categories": [
+    "data",
+    "mcp"
+  ],
+  "compatibility": {
+    "botmux": ">=3.80.0"
+  },
+  "official": true,
+  "distribution": {
+    "type": "github-release",
+    "repo": "botmux-ai/botmux-plugin-data-mcp"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T18:00:41.967Z",
+  "generatedAt": "2026-12-24T07:09:09.026Z",
   "plugins": [
     {
       "id": "agent-chrome",
@@ -35,6 +35,26 @@
       "distribution": {
         "type": "github-release",
         "repo": "yeyitech/botmux-plugin-chat-follower"
+      }
+    },
+    {
+      "id": "data-mcp",
+      "package": "@botmux-ai/plugin-data-mcp",
+      "displayName": "Data MCP",
+      "description": "Official Botmux plugin for identity-bound Data MCP access, SQL query validation/export, and protected host result delivery.",
+      "repo": "https://github.com/botmux-ai/botmux-plugin-data-mcp",
+      "docs": "https://github.com/botmux-ai/botmux-plugin-data-mcp#readme",
+      "categories": [
+        "data",
+        "mcp"
+      ],
+      "compatibility": {
+        "botmux": ">=3.80.0"
+      },
+      "official": true,
+      "distribution": {
+        "type": "github-release",
+        "repo": "botmux-ai/botmux-plugin-data-mcp"
       }
     },
     {
@@ -94,6 +114,27 @@
       "distribution": {
         "type": "github-release",
         "repo": "botmux-ai/botmux-plugin-github"
+      }
+    },
+    {
+      "id": "larkagentx",
+      "package": "@botmux-ai/plugin-larkagentx",
+      "displayName": "LarkAgentX",
+      "description": "Official Botmux IM User Bridge and MCP plugin connecting Botmux to a local LarkAgentX / larkx personal-client environment.",
+      "repo": "https://github.com/botmux-ai/botmux-plugin-larkagentx",
+      "docs": "https://github.com/botmux-ai/botmux-plugin-larkagentx#readme",
+      "categories": [
+        "im-bridge",
+        "lark",
+        "mcp"
+      ],
+      "compatibility": {
+        "botmux": ">=3.84.0"
+      },
+      "official": true,
+      "distribution": {
+        "type": "github-release",
+        "repo": "botmux-ai/botmux-plugin-larkagentx"
       }
     },
     {
