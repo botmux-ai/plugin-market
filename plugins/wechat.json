@@ -1,0 +1,19 @@
+{
+  "id": "wechat",
+  "package": "@zhxiqi/botmux-plugin-wechat",
+  "displayName": "WeChat (Multi-Account)",
+  "description": "Multi-account personal WeChat iLink bridge with multimodal image, voice, file, and video support.",
+  "repo": "https://github.com/ZhXiQi/botmux-plugin-wechat",
+  "docs": "https://github.com/ZhXiQi/botmux-plugin-wechat#readme",
+  "categories": [
+    "integration",
+    "messaging"
+  ],
+  "compatibility": {
+    "botmux": ">=3.59.38"
+  },
+  "distribution": {
+    "type": "github-release",
+    "repo": "ZhXiQi/botmux-plugin-wechat"
+  }
+}

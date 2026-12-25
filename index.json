@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T07:09:09.026Z",
+  "generatedAt": "2026-12-24T08:39:00.038Z",
   "plugins": [
     {
       "id": "agent-chrome",
@@ -176,6 +176,25 @@
       "distribution": {
         "type": "github-release",
         "repo": "yeyitech/botmux-plugin-user-channel"
+      }
+    },
+    {
+      "id": "wechat",
+      "package": "@zhxiqi/botmux-plugin-wechat",
+      "displayName": "WeChat (Multi-Account)",
+      "description": "Multi-account personal WeChat iLink bridge with multimodal image, voice, file, and video support.",
+      "repo": "https://github.com/ZhXiQi/botmux-plugin-wechat",
+      "docs": "https://github.com/ZhXiQi/botmux-plugin-wechat#readme",
+      "categories": [
+        "integration",
+        "messaging"
+      ],
+      "compatibility": {
+        "botmux": ">=3.59.38"
+      },
+      "distribution": {
+        "type": "github-release",
+        "repo": "ZhXiQi/botmux-plugin-wechat"
       }
     },
     {
