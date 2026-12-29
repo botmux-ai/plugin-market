@@ -1,0 +1,20 @@
+{
+  "id": "lark-cli-inbound",
+  "package": "botmux-plugin-lark-cli-inbound",
+  "displayName": "Lark CLI Inbound Bridge",
+  "description": "Inbound-only Botmux IM User Bridge powered by an external lark-cli, with policy narrowing, identity checks, and optional user status reactions (no message sending).",
+  "repo": "https://github.com/botmux-ai/botmux-plugin-lark-cli-inbound",
+  "docs": "https://github.com/botmux-ai/botmux-plugin-lark-cli-inbound#readme",
+  "categories": [
+    "feishu",
+    "im-bridge",
+    "lark"
+  ],
+  "compatibility": {
+    "botmux": "requires deepcoldy/botmux#6731 (44053459b18d); >3.96.0 (unreleased)"
+  },
+  "distribution": {
+    "type": "github-release",
+    "repo": "botmux-ai/botmux-plugin-lark-cli-inbound"
+  }
+}
