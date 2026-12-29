@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T07:38:30.311Z",
+  "generatedAt": "2026-12-29T22:23:19.799Z",
   "plugins": [
     {
       "id": "agent-chrome",
@@ -129,7 +129,7 @@
         "lark"
       ],
       "compatibility": {
-        "botmux": "requires deepcoldy/botmux#6731 (44053459b18d); >3.96.0 (unreleased)"
+        "botmux": ">=3.97.0"
       },
       "distribution": {
         "type": "github-release",
