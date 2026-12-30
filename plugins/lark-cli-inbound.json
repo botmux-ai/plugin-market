@@ -14,7 +14,6 @@
     "botmux": ">=3.97.0"
   },
   "distribution": {
-    "type": "github-release",
-    "repo": "botmux-ai/botmux-plugin-lark-cli-inbound"
+    "type": "npm"
   }
 }
