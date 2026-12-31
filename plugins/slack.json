@@ -10,7 +10,7 @@
     "messaging"
   ],
   "compatibility": {
-    "botmux": ">=3.77.0"
+    "botmux": ">=3.86.0"
   },
   "distribution": {
     "type": "github-release",
