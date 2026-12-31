@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T03:28:47.159Z",
+  "generatedAt": "2026-12-31T10:58:23.237Z",
   "plugins": [
     {
       "id": "agent-chrome",
@@ -175,6 +175,25 @@
       "distribution": {
         "type": "github-release",
         "repo": "botmux-ai/botmux-plugin-open-lark"
+      }
+    },
+    {
+      "id": "slack",
+      "package": "botmux-plugin-slack",
+      "displayName": "Slack",
+      "description": "Slack Socket Mode IM channel with per-connection gateways, thread-scoped sessions, isolated native cores, and host-admin connection management",
+      "repo": "https://github.com/leek-emperor/botmux-plugin-slack",
+      "docs": "https://github.com/leek-emperor/botmux-plugin-slack#readme",
+      "categories": [
+        "integration",
+        "messaging"
+      ],
+      "compatibility": {
+        "botmux": ">=3.86.0"
+      },
+      "distribution": {
+        "type": "github-release",
+        "repo": "leek-emperor/botmux-plugin-slack"
       }
     },
     {

@@ -1,0 +1,19 @@
+{
+  "id": "slack",
+  "package": "botmux-plugin-slack",
+  "displayName": "Slack",
+  "description": "Slack Socket Mode IM channel with per-connection gateways, thread-scoped sessions, isolated native cores, and host-admin connection management",
+  "repo": "https://github.com/leek-emperor/botmux-plugin-slack",
+  "docs": "https://github.com/leek-emperor/botmux-plugin-slack#readme",
+  "categories": [
+    "integration",
+    "messaging"
+  ],
+  "compatibility": {
+    "botmux": ">=3.86.0"
+  },
+  "distribution": {
+    "type": "github-release",
+    "repo": "leek-emperor/botmux-plugin-slack"
+  }
+}
